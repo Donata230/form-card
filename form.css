@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: #f4f6fb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main container */
+.container {
+    width: 900px;
+    height: 450px;
+    background: white;
+    display: flex;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* Login card */
+.login-card {
+    width: 45%;
+    padding: 40px;
+    background: #fff;
+}
+
+.login-card h2 {
+    margin-bottom: 30px;
+    color: #333;
+}
+
+/* Input fields */
+.input-box {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ddd;
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+}
+
+.input-box i {
+    color: #2f6fed;
+    margin-right: 10px;
+}
+
+.input-box input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 14px;
+}
+
+/* Remember & forgot */
+.options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    margin-bottom: 30px;
+}
+
+.options a {
+    text-decoration: none;
+    color: #2f6fed;
+}
+
+/* Login button */
+.login-btn {
+    width: 100%;
+    padding: 12px;
+    background: #2f6fed;
+    border: none;
+    color: white;
+    font-size: 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.login-btn i {
+    margin-right: 6px;
+}
+
+/* Welcome section */
+.welcome-card {
+    width: 55%;
+    background: linear-gradient(135deg, #0a3dbf, #1e6cff);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.welcome-card h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.welcome-card p {
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+/* Signup button */
+.signup-btn {
+    padding: 12px 30px;
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
